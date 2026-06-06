@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="TyC Sports",TyC Sports Play
+https://dd6a7606e1b0.entrypoint.cloud.vustv.com/live/60ba8d2f-4886-4554-9721-026cc9664dbd/index.m3u8
+
+#EXTINF:-1 tvg-name="DSports",DSports
+https://dd6a7606e1b0.entrypoint.cloud.vustv.com/live/b2156821-6d73-4f91-8651-787db8c277bf/index.m3u8
+
+#EXTINF:-1 tvg-name="Fox Sports 2",Fox Sports 2
+https://dd6a7606e1b0.entrypoint.cloud.vustv.com/live/f061f55a-5282-4df7-873d-9dbe9da3eb03/index.m3u8
